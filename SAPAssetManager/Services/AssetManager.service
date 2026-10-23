@@ -18,6 +18,6 @@
 	"Headers": {
         "SAP-PASSPORT": "/SAPAssetManager/Rules/Common/Passport/GetSAPPassportHeaderValue.js",
 		"x-app-info": "/SAPAssetManager/Rules/ApplicationEvents/AppInformationHeader.js",
-		"X-APP-VERSION": "2511.1.0"
+		"X-APP-VERSION": "1.0.0"
     }
 }
