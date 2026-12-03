@@ -157,6 +157,10 @@
 {
    "Source": "/ZEquinorSSAM/Pages/WorkOrders/Operations/PRT/PRTListView.page",
    "Target": "/SAPAssetManager/Pages/WorkOrders/Operations/PRT/PRTListView.page"
+},
+{
+    "Source": "/SAPAssetManager/Pages/Confirmations/ConfirmationsCreateUpdate.page",
+    "Target": "ZEquinorSSAM/Pages/Confirmations/ConfirmationsCreateUpdate.page"
 }
 ]
 }

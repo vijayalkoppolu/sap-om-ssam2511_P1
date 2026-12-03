@@ -59,7 +59,7 @@ function returnLaborTimeMinuteInterval(context, formCellContainerProxy) {
         let durationControl = formCellContainerProxy.getControl('DurationPkr');
        // durationControl.setValue(duration);
         durationControl.setValue(0, false);
-        durationControl.setEditable(false);
+         durationControl.setEditable(true);
 
     //***This block can be used in R4 for external and Internal employee differentiation*** 
     //     const isDurationReadonly = await shouldDurationBeReadonlyFromWorkCenterActivityType(context);
